@@ -5,14 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Maillage — Informations légales</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE: formel et calme, un texte de référence qu'on lit en confiance.
    IDEA: un livret de conditions bien composé, comme un contrat imprimé.
    PICTURE: le texte lui-même ; tableaux soigneusement filetés.
-   COLOUR and TYPE: blanc, encre, vert pétrole de l'app ; Source Serif 4 pour les titres, Inter pour le texte.
+   COLOUR and TYPE: blanc, encre, vert pétrole de l'app ; Source Serif 4 pour les titres, Inter pour le texte, seulement s'ils sont installés sur l'appareil : aucune police chargée depuis Google (adresse IP des visiteurs), repli Georgia et police système.
    LAYOUT: une colonne de lecture de 70 caractères, sommaire en tête, ancres #cgu et #confidentialite. */
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1416);--ink:light-dark(#141b22,#e8ecee);--muted:light-dark(#5a6672,#a3aeb6);--rule:light-dark(#dde3e6,#2a3439);--brand:light-dark(#0f5257,#7cc4c0);--panel:light-dark(#f3f7f7,#162024);--todo:light-dark(#fff1b8,#4a3f10)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -85,6 +82,8 @@ footer{border-top:1px solid var(--rule);padding:22px max(5vw,16px);color:var(--m
   <li>Contact : [adresse e-mail de contact]</li>
   <li>Enregistrement auprès du Data Protection Office (Maurice) : [numéro d’enregistrement]</li>
   <li>Représentant dans l’Union européenne (RGPD, art. 27) : [nom et adresse du représentant]</li>
+  <li>Représentant légal dans l’Union européenne (règlement sur les services numériques, art. 13) : [nom et adresse du représentant légal]</li>
+  <li>Point de contact unique pour les autorités et les utilisateurs (règlement sur les services numériques, art. 11 et 12) : [adresse e-mail de contact], en français ou en anglais</li>
   <li>Hébergement des données : [prestataire], région [Union européenne — pays]</li>
 </ul>
 
@@ -168,8 +167,9 @@ footer{border-top:1px solid var(--rule);padding:22px max(5vw,16px);color:var(--m
 
 <h3 id="cgu-6">Article 6 — Journal partagé</h3>
 <p>Le Journal permet aux Membres d’écrire et de partager des notes. Maillage se limite à les conserver et à les afficher aux Membres autorisés : il ne les analyse pas et n’envoie aucun message à partir de leur contenu.</p>
-<p>Chaque Membre est responsable de ce qu’il écrit et n’y inscrit que ce qui est utile à l’organisation entre proches, dans le respect de la vie privée du Proche. Les informations relatives à la santé d’une personne n’y sont inscrites qu’avec son accord, donné dans l’application. Les notes ne sont ni vérifiées ni validées par l’Éditeur.</p>
+<p>Chaque Membre est responsable de ce qu’il écrit et n’y inscrit que ce qui est utile à l’organisation entre proches, dans le respect de la vie privée du Proche. Les informations relatives à la santé d’une personne n’y sont inscrites qu’avec son accord, donné dans l’application. Le Membre qui y inscrit une telle information sans cet accord en porte seul la responsabilité. Les notes ne sont ni vérifiées ni validées par l’Éditeur.</p>
 <p>Le nom affiché sur chaque note est celui du compte de son auteur et ne peut pas être modifié. Un Membre ne peut modifier ou supprimer que ses propres notes.</p>
+<p>Le retrait de l’accord aux informations relatives à la santé vaut pour les notes écrites ensuite. Pour faire effacer des notes déjà écrites qui la concernent, la personne demande à leur auteur de les supprimer ou écrit à [adresse e-mail de contact] ; l’Éditeur les efface dans un délai d’un mois.</p>
 
 <h3 id="cgu-7">Article 7 — Usages interdits</h3>
 <p>Il est interdit :</p>
@@ -179,6 +179,8 @@ footer{border-top:1px solid var(--rule);padding:22px max(5vw,16px);color:var(--m
   <li>d’utiliser Maillage dans le cadre d’une activité professionnelle ;</li>
   <li>de présenter Maillage à quiconque autrement que comme un outil de coordination familiale ;</li>
   <li>de publier dans le Journal des contenus illégaux, injurieux ou portant atteinte aux droits d’autrui ;</li>
+  <li>d’inscrire dans le Journal des informations relatives à la santé d’une personne sans son accord ;</li>
+  <li>d’utiliser Maillage pour suivre l’état de santé d’une personne, ou à la place d’un professionnel ou d’un service de secours ;</li>
   <li>d’inviter une personne sans son accord ou d’usurper l’identité d’un Membre ;</li>
   <li>de tenter d’accéder aux données d’un Cercle dont on n’est pas Membre, ou de perturber le fonctionnement du service.</li>
 </ul>
@@ -186,7 +188,7 @@ footer{border-top:1px solid var(--rule);padding:22px max(5vw,16px);color:var(--m
 
 <h3 id="cgu-8">Article 8 — Abonnement, prix et droit de rétractation</h3>
 <h4>8.1 Abonnement</h4>
-<p>Un abonnement couvre un Cercle et tous ses Membres. Il est souscrit par l’Aidant principal au prix de [9,99 € TTC par mois], affiché dans l’application avant tout paiement. Le premier mois est gratuit pour un nouvel abonné ; cet essai n’est accordé qu’une fois par compte Apple ou Google. Sauf résiliation au plus tard 24 heures avant la fin de l’essai, l’abonnement est ensuite facturé chaque mois. Sans abonnement actif, le check-in et le Relais s’arrêtent : les Membres en sont prévenus à l’avance, puis le jour de l’arrêt.</p>
+<p>Un abonnement couvre un Cercle et tous ses Membres. Il est souscrit par l’Aidant principal au prix de [9,99 € TTC par mois], affiché dans l’application avant tout paiement. Le premier mois est gratuit pour un nouvel abonné ; cet essai n’est accordé qu’une fois par compte Apple ou Google. Sauf résiliation au plus tard 24 heures avant la fin de l’essai, l’abonnement est ensuite facturé chaque mois. Sans abonnement actif, le check-in et le Relais s’arrêtent : les Membres en sont prévenus à l’avance, puis le jour de l’arrêt. Si l’abonnement n’est pas repris, le Cercle est fermé 23 jours après l’arrêt (les Membres en sont prévenus) et ses données sont supprimées 7 jours plus tard, soit 30 jours après l’arrêt.</p>
 <p>Le paiement, la facturation et le renouvellement passent par l’App Store (Apple) ou Google Play (Google), selon leurs propres conditions. L’abonnement se renouvelle automatiquement chaque mois. L’Aidant principal peut le résilier à tout moment depuis les réglages de son compte Apple ou Google ; la résiliation prend effet à la fin de la période en cours.</p>
 <h4>8.2 Droit de rétractation</h4>
 <p>Le consommateur dispose d’un délai de 14 jours à compter de la souscription pour se rétracter, sans motif. S’il a demandé que le service commence pendant ce délai, il paie le montant correspondant au service fourni jusqu’à sa rétractation. La demande se fait auprès d’Apple ou de Google, ou auprès de l’Éditeur à [adresse e-mail de contact].</p>
@@ -200,7 +202,7 @@ footer{border-top:1px solid var(--rule);padding:22px max(5vw,16px);color:var(--m
   <li>de ce qui arrive au Proche : Maillage sait seulement si le check-in a été fait (article 3.2) ;</li>
   <li>d’un retard ou d’une absence de message dû aux éléments décrits à l’article 5.3 ;</li>
   <li>des décisions des Membres, de leurs actions ou de leur inaction, qu’un message ait été reçu ou non ;</li>
-  <li>du contenu du Journal, écrit par les Membres ;</li>
+  <li>du contenu du Journal, écrit par les Membres, y compris des informations relatives à la santé inscrites sans l’accord de la personne concernée ;</li>
   <li>d’un usage de Maillage contraire aux articles 3.5 et 7.</li>
 </ul>
 <p>Chaque Membre décide seul des suites à donner à un message. En cas d’inquiétude, il contacte directement le Proche et, si nécessaire, les numéros indiqués à l’article 3.3.</p>
@@ -213,7 +215,7 @@ footer{border-top:1px solid var(--rule);padding:22px max(5vw,16px);color:var(--m
   <li><strong>Bases légales</strong> : l’exécution du contrat pour le fonctionnement du compte et du Relais ; le consentement explicite des personnes concernées pour les informations sensibles (par exemple relatives à la santé) qu’elles choisiraient d’inscrire dans le Journal, demandé à part dans l’application et retirable à tout moment.</li>
   <li><strong>Hébergement</strong> : [prestataire], dans l’Union européenne.</li>
   <li><strong>Prestataires</strong> : hébergeur, service d’envoi de SMS [nom], services de notification d’Apple et de Google, service de suivi des abonnements (RevenueCat).</li>
-  <li><strong>Conservation</strong> : historique des check-in 30 jours ; journal technique du Relais 24 mois ; données d’un Cercle fermé supprimées 7 jours après sa fermeture ; invitations restées sans suite 30 jours ; autres données jusqu’à la suppression du compte ou du Cercle.</li>
+  <li><strong>Conservation</strong> : historique des check-in 30 jours ; journal technique 30 jours ; historique des alertes du Relais tant que le Cercle existe, 24 mois au plus ; données d’un Cercle fermé supprimées 7 jours après sa fermeture, et au plus tard 30 jours après l’arrêt de l’abonnement ; invitations restées sans suite 30 jours ; autres données jusqu’à la suppression du compte ou du Cercle.</li>
   <li><strong>Aucune revente</strong> : les données ne sont ni vendues, ni utilisées à des fins publicitaires.</li>
 </ul>
 <p>Chaque Membre peut accéder à ses données, les rectifier, les effacer, en obtenir une copie, s’opposer à un traitement et retirer son consentement, en écrivant à [adresse e-mail de contact] ou au représentant de l’Éditeur dans l’Union européenne. Il peut saisir la CNIL (France), l’autorité de son pays de résidence dans l’Union européenne ou le Data Protection Office de Maurice.</p>
@@ -221,19 +223,20 @@ footer{border-top:1px solid var(--rule);padding:22px max(5vw,16px);color:var(--m
 <h3 id="cgu-11">Article 11 — Durée, résiliation et fermeture du Cercle</h3>
 <p>Les CGU s’appliquent tant que le Membre a un compte. Chaque Membre peut supprimer son compte à tout moment depuis l’application ou en écrivant à [adresse e-mail de contact].</p>
 <p>La suppression d’un compte efface les notes que le Membre a écrites dans le Journal. Si ce Membre est le Proche, ou le seul Aidant principal d’un Cercle, ce Cercle est fermé.</p>
-<p>Le Cercle est fermé lorsque l’Aidant principal le demande, ou lorsque le Proche retire son consentement. Les Membres en sont prévenus. Les données du Cercle sont alors supprimées sous 7 jours, à l’exception du journal technique du Relais, conservé 24 mois (<a href="#cgu-10">article 10</a>).</p>
+<p>Le Cercle est fermé lorsque l’Aidant principal le demande, ou lorsque le Proche retire son consentement. Les Membres en sont prévenus. Le Cercle est aussi fermé 23 jours après l’arrêt du Relais faute d’abonnement. Les données du Cercle sont alors supprimées sous 7 jours ; le journal technique l’est au plus tard 30 jours après chaque action (<a href="#cgu-10">article 10</a>).</p>
 <p>La suppression d’un compte ne résilie pas l’abonnement souscrit auprès d’Apple ou de Google : l’Aidant principal doit le résilier depuis les réglages de son compte Apple ou Google.</p>
 
 <h3 id="cgu-12">Article 12 — Modifications, droit applicable, litiges et contact</h3>
 <p><strong>Modifications.</strong> L’Éditeur peut modifier les CGU. Toute modification importante est annoncée dans l’application au moins 30 jours avant son entrée en vigueur. Le Membre qui la refuse peut supprimer son compte avant cette date.</p>
 <p><strong>Droit applicable.</strong> Les CGU sont soumises au droit [mauricien]. Le consommateur résidant dans l’Union européenne conserve la protection des dispositions impératives du droit de son pays de résidence.</p>
 <p><strong>Litiges.</strong> En cas de réclamation, le Membre écrit d’abord à [adresse e-mail de contact] ; l’Éditeur répond sous 30 jours. À défaut d’accord, le consommateur peut recourir gratuitement à un médiateur de la consommation : [nom et coordonnées du médiateur]. Il peut aussi saisir le tribunal compétent de son lieu de résidence.</p>
+<p><strong>Signaler un contenu illicite.</strong> Toute personne peut signaler un contenu qu’elle estime illicite en écrivant à [adresse e-mail de contact], en indiquant où il se trouve et pourquoi. L’Éditeur accuse réception, examine le signalement sans tarder et informe son auteur de la suite donnée.</p>
 <p><strong>Contact.</strong> [Nom de l’éditeur], [adresse postale], [adresse e-mail de contact].</p>
 </section>
 
 <section class="doc" id="confidentialite" aria-labelledby="t-pc">
 <h2 id="t-pc">Politique de confidentialité</h2>
-<p class="meta">En vigueur au 25 novembre 2026</p>
+<p class="meta">En vigueur au 25 novembre 2026, mise à jour le 21 décembre 2026</p>
 <ul class="sum" aria-label="Sections">
   <li><a href="#pc-1">1. Responsable</a></li><li><a href="#pc-2">2. Données et durées</a></li><li><a href="#pc-3">3. Ce qui n’est pas collecté</a></li>
   <li><a href="#pc-4">4. Bases légales</a></li><li><a href="#pc-5">5. Destinataires</a></li><li><a href="#pc-6">6. Sécurité</a></li>
@@ -250,21 +253,24 @@ footer{border-top:1px solid var(--rule);padding:22px max(5vw,16px);color:var(--m
 <p>Maillage est un outil de coordination familiale. Cette politique explique quelles données il utilise, pourquoi, pendant combien de temps, et comment exercer vos droits.</p>
 
 <h3 id="pc-2">2. Données collectées, usage et durée de conservation</h3>
-<p>Maillage ne collecte que les données nécessaires au fonctionnement du Cercle. Les durées ci-dessous sont appliquées automatiquement par le service.</p>
+<p>Maillage ne collecte que les données nécessaires au fonctionnement du Cercle. Règle générale : toute donnée que nous stockons en dehors d’un compte ou d’un Cercle actif est effacée au plus tard 30 jours après sa création ou sa dernière utilisation. Les durées ci-dessous sont appliquées automatiquement par le service, chaque jour.</p>
 <table class="stack"><thead><tr><th>Donnée</th><th>Fournie par</th><th>Usage</th><th>Conservation</th></tr></thead><tbody>
-<tr><td>Nom affiché, numéro de téléphone</td><td>Le Membre, ou l’aidant qui l’invite</td><td>Compte, invitations, messages du Relais</td><td>Jusqu’à la suppression du compte ou du Cercle</td></tr>
+<tr><td>Nom affiché, numéro de téléphone</td><td>Le Membre, ou l’aidant qui l’invite</td><td>Compte, invitations, messages du Relais</td><td>Jusqu’à la suppression du compte ou du Cercle ; un compte qui n’appartient plus à aucun Cercle est effacé 12 mois après la dernière connexion</td></tr>
 <tr><td>Rôle dans le Cercle, date d’accord aux CGU</td><td>Le Membre</td><td>Droits d’accès, preuve de l’accord</td><td>Jusqu’à la suppression du compte ou du Cercle</td></tr>
 <tr><td>Réglages du Cercle (heure du check-in, fuseau horaire, pauses)</td><td>Aidant principal, Proche</td><td>Fonctionnement du check-in</td><td>Jusqu’à la fermeture du Cercle</td></tr>
 <tr><td>Heures de check-in, visites signalées</td><td>Proche, Membres</td><td>Fonctionnement du Relais</td><td>30 jours</td></tr>
-<tr><td>Historique du Relais (qui a été prévenu, qui a pris des nouvelles, quand)</td><td>Généré par le service</td><td>Fonctionnement, preuve en cas de réclamation</td><td>24 mois</td></tr>
-<tr><td>Journal technique des actions</td><td>Généré par le service</td><td>Sécurité, preuve en cas de réclamation</td><td>24 mois</td></tr>
+<tr><td>Historique des alertes du Relais (qui a été prévenu, qui a pris des nouvelles, quand)</td><td>Généré par le service</td><td>Fonctionnement, historique du Cercle</td><td>Tant que le Cercle existe, 24 mois au plus</td></tr>
+<tr><td>Journal technique des actions</td><td>Généré par le service</td><td>Sécurité, preuve en cas de réclamation</td><td>30 jours ; la trace de l’accord aux informations de santé est gardée tant que le Cercle existe, pour pouvoir prouver cet accord</td></tr>
 <tr><td>Notes du Journal</td><td>Membres</td><td>Organisation entre proches</td><td>Jusqu’à leur suppression, celle du compte de leur auteur ou celle du Cercle</td></tr>
 <tr><td>Jeton de notification</td><td>Appareil du Membre</td><td>Envoi des notifications</td><td>Jusqu’à la suppression du compte</td></tr>
 <tr><td>File d’envoi des messages</td><td>Générée par le service</td><td>Envoi et nouvelles tentatives</td><td>30 jours</td></tr>
 <tr><td>Nom et numéro d’une personne invitée, pas encore inscrite</td><td>L’aidant qui l’invite</td><td>Invitation, SMS d’information</td><td>30 jours si la personne ne s’inscrit pas</td></tr>
-<tr><td>État de l’abonnement (essai, échéance, renouvellement, store)</td><td>Apple ou Google, via RevenueCat</td><td>Fonctionnement de l’abonnement, préavis d’arrêt du Relais</td><td>Jusqu’à la suppression du compte</td></tr>
+<tr><td>État de l’abonnement (essai, échéance, renouvellement, store)</td><td>Apple ou Google, via RevenueCat</td><td>Fonctionnement de l’abonnement, préavis d’arrêt du Relais</td><td>Tant que l’abonnement court, puis 30 jours après sa fin</td></tr>
+<tr><td>Journal des connexions et sessions (numéro, adresse IP, date)</td><td>Générés par le service</td><td>Sécurité de la connexion</td><td>30 jours ; une session inutilisée pendant 30 jours est fermée</td></tr>
+<tr><td>Session de connexion sur le téléphone</td><td>L’application</td><td>Rester connecté</td><td>Sur le téléphone seulement, jusqu’à la déconnexion ou la suppression de l’application</td></tr>
 </tbody></table>
-<p>Lorsqu’un Cercle est fermé, ses données sont supprimées 7 jours après la fermeture, sauf le journal technique des actions, conservé 24 mois.</p>
+<p>Le numéro de téléphone est indispensable pour créer un compte et recevoir les messages du Relais ; sans lui, Maillage ne peut pas fonctionner. Les notes du Journal et l’accord aux informations de santé sont facultatifs.</p>
+<p>Lorsqu’un Cercle est fermé, ses données sont supprimées 7 jours après la fermeture. Le journal technique des actions est effacé au plus tard 30 jours après chaque action. Les factures et reçus de l’abonnement sont établis et conservés par Apple ou Google ; l’Éditeur n’en garde pas de copie.</p>
 
 <h3 id="pc-3">3. Ce que Maillage ne collecte pas</h3>
 <ul>
@@ -272,7 +278,8 @@ footer{border-top:1px solid var(--rule);padding:22px max(5vw,16px);color:var(--m
   <li>Aucun signal du corps ni aucun mouvement : pas d’accéléromètre, de podomètre, de rythme cardiaque ni de sommeil.</li>
   <li>Aucun contact du répertoire : les invitations se font en saisissant un numéro.</li>
   <li>Aucune donnée de paiement : l’abonnement est géré par Apple ou Google, qui ne transmettent pas vos coordonnées bancaires à l’Éditeur. L’Éditeur ne reçoit que l’état de l’abonnement (essai, actif, date d’échéance).</li>
-  <li>Aucun suivi publicitaire, aucune revente de données.</li>
+  <li>Aucun suivi publicitaire, aucune mesure d’audience, aucun outil d’analyse dans l’application, aucune revente de données. L’application ne dépose aucun cookie ; elle garde seulement sur le téléphone la session de connexion, strictement nécessaire.</li>
+  <li>RevenueCat n’est contacté que lorsque l’Aidant principal ouvre l’offre d’abonnement, s’abonne, restaure ou gère son abonnement, jamais à la simple ouverture de l’application.</li>
 </ul>
 
 <h3 id="pc-4">4. Bases légales</h3>
@@ -280,8 +287,10 @@ footer{border-top:1px solid var(--rule);padding:22px max(5vw,16px);color:var(--m
 <tr><td>Compte, Cercle, check-in, Relais, envoi des messages</td><td>Exécution du contrat (art. 6.1.b)</td></tr>
 <tr><td>Accord du Proche au fonctionnement du Cercle</td><td>Consentement (art. 6.1.a), donné dans l’application et retirable à tout moment</td></tr>
 <tr><td>Informations sensibles qu’un Membre choisit d’écrire dans le Journal (par exemple relatives à la santé)</td><td>Consentement explicite de la personne concernée (art. 9.2.a), demandé à part dans l’application, facultatif et retirable à tout moment dans les Réglages</td></tr>
-<tr><td>Journal technique des actions</td><td>Intérêt légitime : sécurité du service et preuve en cas de réclamation (art. 6.1.f)</td></tr>
+<tr><td>Invitation d’une personne pas encore inscrite (nom, numéro, SMS d’information)</td><td>Intérêt légitime de l’aidant à constituer le Cercle (art. 6.1.f)</td></tr>
+<tr><td>Journal technique des actions (30 jours)</td><td>Intérêt légitime : sécurité du service et preuve en cas de réclamation (art. 6.1.f) ; trace de l’accord aux informations de santé : obligation de pouvoir prouver le consentement (art. 7.1)</td></tr>
 </tbody></table>
+<p>Maillage ne prend aucune décision automatisée produisant des effets juridiques à votre égard : le Relais envoie des messages selon l’heure et les règles choisies par le Cercle.</p>
 <p>Retirer un consentement n’affecte pas les traitements faits avant ce retrait. Le Proche qui retire son accord entraîne la fermeture du Cercle.</p>
 
 <h3 id="pc-5">5. Destinataires, prestataires et transferts hors de l’Union européenne</h3>
@@ -289,13 +298,14 @@ footer{border-top:1px solid var(--rule);padding:22px max(5vw,16px);color:var(--m
 <p><strong>Prestataires.</strong> L’Éditeur fait appel à des prestataires qui traitent les données uniquement pour son compte :</p>
 <table class="stack"><thead><tr><th>Prestataire</th><th>Rôle</th><th>Données concernées</th><th>Pays</th></tr></thead><tbody>
 <tr><td>[Hébergeur]</td><td>Hébergement de la base de données</td><td>Toutes les données du service</td><td>Union européenne ([pays])</td></tr>
-<tr><td>Twilio</td><td>Envoi des SMS du Relais</td><td>Numéro de téléphone, texte du message</td><td>États-Unis</td></tr>
+<tr><td>Twilio</td><td>Envoi des SMS du code de connexion et du Relais</td><td>Numéro de téléphone, texte du message ; Twilio garde un historique des SMS pendant [durée de conservation chez Twilio]</td><td>États-Unis</td></tr>
 <tr><td>RevenueCat</td><td>Suivi des abonnements App Store et Google Play</td><td>Identifiant de compte Maillage, état de l’abonnement</td><td>États-Unis</td></tr>
 <tr><td>Expo, Apple, Google</td><td>Envoi des notifications</td><td>Jeton de notification, texte du message</td><td>États-Unis</td></tr>
 </tbody></table>
 <p>Les messages ne contiennent que le prénom du Proche et l’état du check-in ou du Relais, jamais le contenu du Journal.</p>
 <p><strong>Apple et Google</strong> gèrent les abonnements en tant que responsables de traitement indépendants, selon leurs propres politiques.</p>
-<p><strong>Transferts.</strong> Les transferts vers les États-Unis sont encadrés par le cadre de protection des données UE–États-Unis lorsque le prestataire y est certifié, et à défaut par les clauses contractuelles types de la Commission européenne. L’Éditeur, établi à Maurice, n’accède aux données que pour l’administration du service, avec les mêmes garanties.</p>
+<p><strong>Transferts.</strong> Les transferts vers les États-Unis sont encadrés par le cadre de protection des données UE–États-Unis lorsque le prestataire y est certifié, et à défaut par les clauses contractuelles types de la Commission européenne. L’Éditeur, établi à Maurice, pays pour lequel la Commission européenne n’a pas pris de décision d’adéquation, n’accède aux données que pour l’administration du service ; cet accès est encadré par [garantie retenue pour les accès depuis Maurice]. Vous pouvez obtenir une copie de ces garanties en écrivant à [adresse e-mail dédiée].</p>
+<p><strong>Ces pages</strong> sont hébergées par GitHub Pages (GitHub, États-Unis), qui reçoit l’adresse IP des visiteurs pour les afficher. Elles n’utilisent ni cookie, ni mesure d’audience, ni police chargée depuis un service tiers.</p>
 <p><strong>Autorités.</strong> Les données ne sont communiquées à une autorité que si la loi l’impose. Elles ne sont jamais vendues.</p>
 
 <h3 id="pc-6">6. Sécurité des données</h3>
@@ -303,7 +313,7 @@ footer{border-top:1px solid var(--rule);padding:22px max(5vw,16px);color:var(--m
   <li>Connexion par code à usage unique envoyé par SMS ; aucun mot de passe à retenir.</li>
   <li>Échanges chiffrés entre l’application et le serveur (HTTPS).</li>
   <li>Cloisonnement des Cercles par des règles d’accès appliquées directement dans la base de données : un Membre ne peut lire que les Cercles dont il fait partie, selon son rôle.</li>
-  <li>Journal technique des actions qui ne peut être ni modifié ni effacé avant 24 mois.</li>
+  <li>Journal technique des actions qui ne peut être ni modifié ni effacé pendant 30 jours, puis est effacé automatiquement.</li>
   <li>Accès de l’Éditeur limité à l’administration du service.</li>
 </ul>
 <p>En cas de violation de données présentant un risque, l’Éditeur prévient l’autorité compétente dans les 72 heures et, si le risque est élevé, les personnes concernées.</p>
@@ -311,9 +321,10 @@ footer{border-top:1px solid var(--rule);padding:22px max(5vw,16px);color:var(--m
 <h3 id="pc-7">7. Vos droits et comment les exercer</h3>
 <p>Vous pouvez accéder à vos données, les rectifier, les effacer, en recevoir une copie, vous opposer à un traitement fondé sur l’intérêt légitime, en limiter l’usage et retirer votre consentement.</p>
 <table class="stack"><thead><tr><th>Ce que vous voulez faire</th><th>Comment</th></tr></thead><tbody>
+<tr><td>Recevoir une copie de vos données</td><td>Dans l’application : Réglages › Télécharger mes données</td></tr>
 <tr><td>Supprimer votre compte et vos notes</td><td>Dans l’application : Réglages › Supprimer mon compte</td></tr>
 <tr><td>Retirer votre accord (Proche)</td><td>Dans l’application : fermer le Cercle</td></tr>
-<tr><td>Retirer votre accord aux informations de santé du Journal</td><td>Dans l’application : Réglages › Informations de santé dans le Journal</td></tr>
+<tr><td>Retirer votre accord aux informations de santé du Journal</td><td>Dans l’application : Réglages › Informations de santé dans le Journal. Les notes déjà écrites ne sont pas effacées automatiquement : leur auteur peut les supprimer, ou vous pouvez demander leur effacement à [adresse e-mail dédiée] (sous un mois).</td></tr>
 <tr><td>Quitter un Cercle</td><td>Dans l’application : Cercle › Quitter</td></tr>
 <tr><td>Tout autre droit</td><td>Écrire à [adresse e-mail dédiée] ou au représentant dans l’Union européenne</td></tr>
 </tbody></table>
@@ -323,7 +334,7 @@ footer{border-top:1px solid var(--rule);padding:22px max(5vw,16px);color:var(--m
   <li><strong>Dans l’application</strong> : Réglages › Supprimer mon compte. La suppression est immédiate.</li>
   <li><strong>Sans l’application</strong> : écrivez à [adresse e-mail dédiée] en indiquant le numéro de téléphone du compte. L’Éditeur vérifie que la demande vient du titulaire de ce numéro, puis supprime le compte dans un délai d’un mois.</li>
   <li><strong>Ce qui est supprimé</strong> : votre compte, votre nom, votre numéro, votre jeton de notification et les notes que vous avez écrites dans le Journal. Si vous êtes le Proche, ou le seul Aidant principal d’un Cercle, ce Cercle est fermé et ses données sont supprimées sous 7 jours.</li>
-  <li><strong>Ce qui est conservé</strong> : le journal technique des actions, pendant 24 mois, pour la sécurité du service et la preuve en cas de réclamation.</li>
+  <li><strong>Ce qui est conservé</strong> : le journal technique des actions, au plus 30 jours après chaque action, pour la sécurité du service et la preuve en cas de réclamation.</li>
   <li>La suppression du compte ne résilie pas un abonnement souscrit auprès d’Apple ou de Google.</li>
 </ul>
 
