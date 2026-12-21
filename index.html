@@ -215,7 +215,7 @@ footer{border-top:1px solid var(--rule);padding:22px max(5vw,16px);color:var(--m
   <li><strong>Bases légales</strong> : l’exécution du contrat pour le fonctionnement du compte et du Relais ; le consentement explicite des personnes concernées pour les informations sensibles (par exemple relatives à la santé) qu’elles choisiraient d’inscrire dans le Journal, demandé à part dans l’application et retirable à tout moment.</li>
   <li><strong>Hébergement</strong> : [prestataire], dans l’Union européenne.</li>
   <li><strong>Prestataires</strong> : hébergeur, service d’envoi de SMS [nom], services de notification d’Apple et de Google, service de suivi des abonnements (RevenueCat).</li>
-  <li><strong>Conservation</strong> : historique des check-in 30 jours ; journal technique 30 jours ; historique des alertes du Relais tant que le Cercle existe, 24 mois au plus ; données d’un Cercle fermé supprimées 7 jours après sa fermeture, et au plus tard 30 jours après l’arrêt de l’abonnement ; invitations restées sans suite 30 jours ; autres données jusqu’à la suppression du compte ou du Cercle.</li>
+  <li><strong>Conservation</strong> : historique des check-in 30 jours ; journal technique 30 jours ; historique des alertes du Relais 30 jours après la clôture de chaque alerte ; données d’un Cercle fermé supprimées 7 jours après sa fermeture, et au plus tard 30 jours après l’arrêt de l’abonnement ; invitations restées sans suite 30 jours ; autres données jusqu’à la suppression du compte ou du Cercle.</li>
   <li><strong>Aucune revente</strong> : les données ne sont ni vendues, ni utilisées à des fins publicitaires.</li>
 </ul>
 <p>Chaque Membre peut accéder à ses données, les rectifier, les effacer, en obtenir une copie, s’opposer à un traitement et retirer son consentement, en écrivant à [adresse e-mail de contact] ou au représentant de l’Éditeur dans l’Union européenne. Il peut saisir la CNIL (France), l’autorité de son pays de résidence dans l’Union européenne ou le Data Protection Office de Maurice.</p>
@@ -255,11 +255,11 @@ footer{border-top:1px solid var(--rule);padding:22px max(5vw,16px);color:var(--m
 <h3 id="pc-2">2. Données collectées, usage et durée de conservation</h3>
 <p>Maillage ne collecte que les données nécessaires au fonctionnement du Cercle. Règle générale : toute donnée que nous stockons en dehors d’un compte ou d’un Cercle actif est effacée au plus tard 30 jours après sa création ou sa dernière utilisation. Les durées ci-dessous sont appliquées automatiquement par le service, chaque jour.</p>
 <table class="stack"><thead><tr><th>Donnée</th><th>Fournie par</th><th>Usage</th><th>Conservation</th></tr></thead><tbody>
-<tr><td>Nom affiché, numéro de téléphone</td><td>Le Membre, ou l’aidant qui l’invite</td><td>Compte, invitations, messages du Relais</td><td>Jusqu’à la suppression du compte ou du Cercle ; un compte qui n’appartient plus à aucun Cercle est effacé 12 mois après la dernière connexion</td></tr>
+<tr><td>Nom affiché, numéro de téléphone</td><td>Le Membre, ou l’aidant qui l’invite</td><td>Compte, invitations, messages du Relais</td><td>Jusqu’à la suppression du compte ou du Cercle ; un compte qui n’appartient à aucun Cercle est effacé 30 jours après la dernière connexion</td></tr>
 <tr><td>Rôle dans le Cercle, date d’accord aux CGU</td><td>Le Membre</td><td>Droits d’accès, preuve de l’accord</td><td>Jusqu’à la suppression du compte ou du Cercle</td></tr>
 <tr><td>Réglages du Cercle (heure du check-in, fuseau horaire, pauses)</td><td>Aidant principal, Proche</td><td>Fonctionnement du check-in</td><td>Jusqu’à la fermeture du Cercle</td></tr>
 <tr><td>Heures de check-in, visites signalées</td><td>Proche, Membres</td><td>Fonctionnement du Relais</td><td>30 jours</td></tr>
-<tr><td>Historique des alertes du Relais (qui a été prévenu, qui a pris des nouvelles, quand)</td><td>Généré par le service</td><td>Fonctionnement, historique du Cercle</td><td>Tant que le Cercle existe, 24 mois au plus</td></tr>
+<tr><td>Historique des alertes du Relais (qui a été prévenu, qui a pris des nouvelles, quand)</td><td>Généré par le service</td><td>Fonctionnement, historique du Cercle</td><td>30 jours après la clôture de l’alerte</td></tr>
 <tr><td>Journal technique des actions</td><td>Généré par le service</td><td>Sécurité, preuve en cas de réclamation</td><td>30 jours ; la trace de l’accord aux informations de santé est gardée tant que le Cercle existe, pour pouvoir prouver cet accord</td></tr>
 <tr><td>Notes du Journal</td><td>Membres</td><td>Organisation entre proches</td><td>Jusqu’à leur suppression, celle du compte de leur auteur ou celle du Cercle</td></tr>
 <tr><td>Jeton de notification</td><td>Appareil du Membre</td><td>Envoi des notifications</td><td>Jusqu’à la suppression du compte</td></tr>
@@ -298,7 +298,7 @@ footer{border-top:1px solid var(--rule);padding:22px max(5vw,16px);color:var(--m
 <p><strong>Prestataires.</strong> L’Éditeur fait appel à des prestataires qui traitent les données uniquement pour son compte :</p>
 <table class="stack"><thead><tr><th>Prestataire</th><th>Rôle</th><th>Données concernées</th><th>Pays</th></tr></thead><tbody>
 <tr><td>[Hébergeur]</td><td>Hébergement de la base de données</td><td>Toutes les données du service</td><td>Union européenne ([pays])</td></tr>
-<tr><td>Twilio</td><td>Envoi des SMS du code de connexion et du Relais</td><td>Numéro de téléphone, texte du message ; Twilio garde un historique des SMS pendant [durée de conservation chez Twilio]</td><td>États-Unis</td></tr>
+<tr><td>Twilio</td><td>Envoi des SMS du code de connexion et du Relais</td><td>Numéro de téléphone, texte du message ; Twilio garde un historique des SMS envoyés (numéro, texte, date) ; l’Éditeur le fait effacer au plus tard 30 jours après l’envoi</td><td>États-Unis</td></tr>
 <tr><td>RevenueCat</td><td>Suivi des abonnements App Store et Google Play</td><td>Identifiant de compte Maillage, état de l’abonnement</td><td>États-Unis</td></tr>
 <tr><td>Expo, Apple, Google</td><td>Envoi des notifications</td><td>Jeton de notification, texte du message</td><td>États-Unis</td></tr>
 </tbody></table>
